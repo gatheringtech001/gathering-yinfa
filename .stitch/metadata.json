@@ -1,0 +1,19 @@
+{
+  "projectId": "3326566852286758918",
+  "projectName": "projects/3326566852286758918",
+  "title": "银发安心小程序 - Codex Prototype",
+  "designSystem": {
+    "localName": "gathering-yinfa",
+    "stitchDisplayName": "Gathering Yinfa",
+    "assetId": "6e2fc59142484bb9900d2cee956a7ccd",
+    "sourceScreenInstanceId": "17870031586723221314",
+    "sourceScreen": "projects/3326566852286758918/screens/17870031586723221314"
+  },
+  "summary": {
+    "primaryColor": "#2F766D",
+    "fontFamily": "Noto Sans SC",
+    "roundness": "8px to 16px",
+    "purpose": "New-elder visual and experience design system for mature, calm, trustworthy, accessible interfaces."
+  },
+  "updatedAt": "2026-07-04"
+}
