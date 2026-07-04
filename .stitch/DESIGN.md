@@ -1,5 +1,5 @@
 ---
-name: New Elder Visual Experience
+name: gathering-yinfa
 colors:
   surface: '#FAFAF7'
   surface-dim: '#E8E5DD'
@@ -104,7 +104,7 @@ spacing:
   margin-desktop: 48px
 ---
 
-# Design System: New Elder Visual Experience
+# Design System: gathering-yinfa
 
 ## 1. Visual Theme & Atmosphere
 
